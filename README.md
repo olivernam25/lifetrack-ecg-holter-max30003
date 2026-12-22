@@ -6,7 +6,7 @@
 
 **LIFETRACK** is a compact, chest-worn 3-lead ECG Holter device designed for continuous ambulatory heart monitoring, local data buffering, and real-time wireless streaming.
 
-> **Note:** Detailed schematics, Altium Designer / Fusion 360 source files, and embedded firmware source code are kept private for intellectual property protection. This public repository presents the high-level product overview and 2D/3D PCB hardware previews.
+> **Intellectual Property & Access Notice:** Detailed schematics, Altium Designer / Fusion 360 source files, and embedded firmware source code are proprietary and kept private. To request access to the schematics or source code for licensing, evaluation, or collaboration, please contact **Le Thanh Nam** at **thanhnam25.work@gmail.com**.
 
 ---
 
